@@ -3,60 +3,89 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidade — Spherical Chess (Xadrez Esférico)</title>
+  <title>Spherical Chess — Xadrez Esférico 3D (v1.0.0)</title>
+  <meta name="description" content="Xadrez geodésico 3D em uma esfera icosaédrica de 642 casas. Jogue contra IA Alpha-Beta, local ou online no Android e Windows.">
   <style>
     :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
     body {
+      margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #070b14;
-      color: #e6ecf5;
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 36px 20px 64px;
-      line-height: 1.65;
+      background: radial-gradient(circle at 50% 0%, #0f1b33 0%, #050811 65%);
+      color: #eaf0f8;
+      line-height: 1.6;
     }
-    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; color: #ffffff; }
-    h2 { font-size: 1.25rem; margin-top: 2rem; color: #7cc4ff; border-bottom: 1px solid #1e2a40; padding-bottom: 6px; }
-    a { color: #56d39c; }
-    .meta { color: #8c9bb3; font-size: 0.92rem; margin-bottom: 1.75rem; }
-    .card { background: #0e1525; border: 1px solid #1c2840; border-radius: 14px; padding: 20px 24px; margin-top: 16px; }
-    ul { padding-left: 20px; }
-    li { margin: 8px 0; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 48px 20px 80px; }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(52, 211, 153, 0.14); border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #5eead4; font-size: 0.84rem; font-weight: 600; letter-spacing: 0.04em;
+    }
+    h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); margin: 16px 0 8px; letter-spacing: -0.02em; }
+    .sub { color: #9fb0c9; font-size: 1.12rem; max-width: 680px; margin: 0 0 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin: 28px 0 42px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 15px 24px; border-radius: 14px; font-weight: 700; text-decoration: none;
+      font-size: 1rem; transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.94; }
+    .btn-android { background: #22c55e; color: #04130a; }
+    .btn-win { background: #f8fafc; color: #090d16; }
+    .btn-sec { background: rgba(255,255,255,0.07); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.14); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
+    .card {
+      background: rgba(14, 22, 38, 0.85); border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 18px; padding: 22px;
+    }
+    .card h3 { margin: 0 0 8px; color: #7dd3fc; font-size: 1.08rem; }
+    .card p { margin: 0; color: #b5c4d8; font-size: 0.95rem; }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 36px 0; }
+    .shots img { width: 100%; border-radius: 16px; border: 1px solid rgba(255,255,255,0.12); display: block; }
+    footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.1); color: #7e90aa; font-size: 0.9rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer a { color: #7dd3fc; text-decoration: none; }
   </style>
 </head>
 <body>
-  <h1>Spherical Chess / Xadrez Esférico</h1>
-  <div class="meta">Privacy Policy / Política de Privacidade · Last updated: December 2026</div>
+  <div class="wrap">
+    <span class="badge">v1.0.0 · Godot 4.4 Native 3D</span>
+    <h1>Spherical Chess</h1>
+    <p class="sub">Xadrez geodésico 3D em uma esfera contínua de <strong>642 casas</strong> (12 pentágonos e 630 hexágonos) — sem bordas, com ataques orbitais, Casa do Rei nos polos e IA Alpha-Beta em múltiplos níveis.</p>
 
-  <div class="card">
-    <h2>Português (Brasil)</h2>
-    <p>O aplicativo <strong>Spherical Chess (Xadrez Esférico)</strong> respeita a sua privacidade. Esta política explica quais dados podem ser processados ao utilizar o jogo em dispositivos Android e Desktop.</p>
-    <ul>
-      <li><strong>Armazenamento Local:</strong> O progresso das partidas, preferências de tema, configurações de áudio, dificuldade da IA e compras restauráveis são salvos localmente no seu dispositivo.</li>
-      <li><strong>Google AdMob (Anúncios):</strong> Na versão gratuita para Android, podemos exibir banners, anúncios intersticiais e anúncios recompensados via Google AdMob. O AdMob pode coletar identificadores de publicidade do dispositivo, endereço IP e dados de interação para veiculação e medição de anúncios, conforme as políticas da Google. Usuários da União Europeia recebem diálogo de consentimento UMP/GDPR.</li>
-      <li><strong>Google Play Billing (Compras no App):</strong> Compras opcionais (como remoção de anúncios e pacotes de temas) são processadas exclusivamente pela Google Play Store; não coletamos nem armazenamos dados de cartão de crédito.</li>
-      <li><strong>Firebase (Multiplayer Online Opcional):</strong> Caso utilize o modo multijogador online, o Firebase Authentication e o Cloud Firestore podem processar identificadores de conta (ou convidado anônimo), nome de exibição e estado da partida para sincronizar lances em tempo real.</li>
-    </ul>
-    <p>Não vendemos nem compartilhamos seus dados pessoais com terceiros fora dos provedores técnicos acima. Você pode redefinir ou limitar o ID de publicidade nas configurações do seu dispositivo Android.</p>
-    <p><strong>Políticas dos terceiros:</strong>
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy</a> ·
-      <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob</a> ·
-      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a>
-    </p>
-    <p><strong>Exclusão de dados e contato:</strong> Para solicitar a exclusão de dados de partidas online ou tirar dúvidas, abra uma solicitação no repositório oficial ou entre em contato via <a href="https://github.com/greathiago" target="_blank" rel="noopener">github.com/greathiago</a>.</p>
-  </div>
+    <div class="cta-row">
+      <a class="btn btn-android" href="https://github.com/greathiago/spherical-chess-site/releases/latest/download/SphericalChess-v1.0.0-android.apk">Baixar para Android (APK)</a>
+      <a class="btn btn-win" href="https://github.com/greathiago/spherical-chess-site/releases/latest/download/SphericalChess-v1.0.0-windows.exe">Baixar para Windows (EXE)</a>
+      <a class="btn btn-sec" href="privacy.html">Política de Privacidade</a>
+    </div>
 
-  <div class="card">
-    <h2>English</h2>
-    <p><strong>Spherical Chess</strong> respects your privacy. This policy describes what information may be processed when playing on Android and Desktop.</p>
-    <ul>
-      <li><strong>Local Storage:</strong> Match state, cosmetic themes, audio settings, AI difficulty, and local entitlements are stored locally on your device.</li>
-      <li><strong>Google AdMob:</strong> The free Android version may display banner, interstitial, and rewarded ads served by Google AdMob. AdMob may process device advertising IDs, IP address, and ad interaction metrics subject to Google's policies and regional UMP/GDPR consent controls.</li>
-      <li><strong>Google Play Billing:</strong> Optional in-app purchases (such as Remove Ads and cosmetic theme packs) are processed solely by Google Play; we never access or store payment credentials.</li>
-      <li><strong>Firebase (Optional Online Multiplayer):</strong> If you choose to play online, Firebase Authentication and Cloud Firestore process an account or anonymous guest identifier, display name, and match board state to sync moves.</li>
-    </ul>
-    <p>We do not sell your personal information. You can manage or reset your Advertising ID in your device settings.</p>
-    <p><strong>Contact &amp; data deletion requests:</strong> <a href="https://github.com/greathiago" target="_blank" rel="noopener">github.com/greathiago</a></p>
+    <div class="shots">
+      <img src="assets/screen_play.png" alt="Spherical Chess — Gameplay 3D no Android">
+      <img src="assets/screen_south.png" alt="Spherical Chess — Polo Sul e Mapa Tático">
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Topologia Geodésica Pura</h3>
+        <p>630 hexágonos e 12 pentágonos em esfera fechada. Torres, Bispos e Rainhas percorrem grandes círculos e meridianos ao redor do globo sem paredes.</p>
+      </div>
+      <div class="card">
+        <h3>IA Alpha-Beta Assíncrona</h3>
+        <p>Três níveis (Iniciante, Tático e Mestre) com Tabela de Transposição Zobrist, Busca de Quiescência e Dica IA rodando em thread separada a 60 FPS.</p>
+      </div>
+      <div class="card">
+        <h3>Controles &amp; Mapa Tático</h3>
+        <p>Gire a esfera livremente por toque, mouse ou gamepad, toque em qualquer ponto do Mapa Tático 2D para focar a câmera e acompanhe o relógio Blitz 3+2 ou Rápida 10m.</p>
+      </div>
+      <div class="card">
+        <h3>Temas Cosméticos &amp; Online</h3>
+        <p>Três paletas completas (Clássico, Cyber Neon e Ouro Cósmico), modo dois jogadores local e partidas online via Firebase.</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>© 2026 Spherical Chess · Xadrez Esférico 3D</span>
+      <span><a href="privacy.html">Privacy Policy / Política de Privacidade</a> · <a href="https://github.com/greathiago/spherical-chess-site/releases">Releases</a></span>
+    </footer>
   </div>
 </body>
 </html>
